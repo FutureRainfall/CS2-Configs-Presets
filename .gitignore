@@ -1,4 +1,5 @@
 *.vcfg
+autoexec.cfg
 pwa*.cfg
 gamemode_*.cfg
 gamestate_*.cfg
